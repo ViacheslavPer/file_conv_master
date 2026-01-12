@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+SQLAlchemy==2.0.19
+asyncpg
+aiofiles
+python-multipart
+ffmpeg-python>=0.2.0
+python-dotenv
+alembic
